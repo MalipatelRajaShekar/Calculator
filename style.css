@@ -1,0 +1,116 @@
+
+body {
+    background-color: grey !important;
+}
+
+
+* {
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #f2f2f2;
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Title */
+.one h1 {
+    margin-bottom: 10px;
+}
+
+/* Display */
+.two {
+    margin-bottom: 15px;
+}
+
+#display {
+    width: 260px;
+    height: 50px;
+    font-size: 20px;
+    padding: 10px;
+    text-align: right;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+/* Number buttons */
+.three {
+    width: 270px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+
+/* Operator buttons */
+.four {
+    width: 270px;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+
+/* Clear & Equal */
+.five {
+    width: 270px;
+    display: flex;
+    justify-content: space-between;
+}
+
+/* Common button style */
+button {
+    width: 60px;
+    height: 45px;
+    margin: 5px;
+    font-size: 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* Numbers */
+.visible {
+    background-color: #e0e0e0;
+}
+
+.visible:hover {
+    background-color: #d5d5d5;
+}
+
+/* Operators */
+.operator {
+    background-color: #ff9800;
+    color: white;
+}
+
+.operator:hover {
+    background-color: #fb8c00;
+}
+
+/* Clear */
+#clear {
+    width: 130px;
+    background-color: #f44336;
+    color: white;
+}
+
+#clear:hover {
+    background-color: #e53935;
+}
+
+/* Equal */
+#equal {
+    width: 130px;
+    background-color: #4caf50;
+    color: white;
+}
+
+#equal:hover {
+    background-color: #43a047;
+}
